@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Tracking - StyleHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2 class="logo">STYLEHUB.</h2>
+        <a href="index.html">Home</a>
+    </header>
+
+    <section id="tracking-section">
+
+        <h1>Track Your Order 🚚</h1>
+        <p>Check your order delivery status</p>
+
+        <div class="product-card">
+
+            <h2>Enter Order ID</h2>
+
+            <input
+                type="text"
+                id="order-id"
+                placeholder="Enter Your Order ID"
+            >
+
+            <button onclick="trackOrder()">
+                Track Order
+            </button>
+
+            <div id="tracking-result"></div>
+
+        </div>
+
+    </section>
+
+    <script src="tracking.js"></script>
+
+</body>
+</html>

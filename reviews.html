@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews & Ratings - StyleHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2 class="logo">STYLEHUB.</h2>
+        <a href="index.html">Home</a>
+    </header>
+
+    <section id="reviews-section">
+        <h1>Customer Reviews ⭐</h1>
+
+        <div class="product-card">
+            <h2>Write Your Review</h2>
+
+            <form id="review-form">
+
+                <input
+                    type="text"
+                    id="reviewer-name"
+                    placeholder="Enter Your Name"
+                    required
+                >
+
+                <select id="rating" required>
+                    <option value="">Select Rating</option>
+                    <option value="5">⭐⭐⭐⭐⭐ - Excellent</option>
+                    <option value="4">⭐⭐⭐⭐ - Very Good</option>
+                    <option value="3">⭐⭐⭐ - Good</option>
+                    <option value="2">⭐⭐ - Average</option>
+                    <option value="1">⭐ - Poor</option>
+                </select>
+
+                <textarea
+                    id="review-text"
+                    placeholder="Write Your Review..."
+                    required
+                ></textarea>
+
+                <button type="submit">Submit Review</button>
+
+            </form>
+        </div>
+
+        <h2>What Our Customers Say ❤️</h2>
+
+        <div id="review-list"></div>
+
+    </section>
+
+    <script src="reviews.js"></script>
+
+</body>
+</html>

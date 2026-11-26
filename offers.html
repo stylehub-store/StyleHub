@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offers & Coupons - StyleHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2 class="logo">STYLEHUB.</h2>
+        <a href="index.html">Home</a>
+    </header>
+
+    <section id="offers-section">
+
+        <h1>Special Offers 🎉</h1>
+        <p>Use Coupon Codes and Save More!</p>
+
+        <div class="product-card">
+            <h2>Available Coupons</h2>
+
+            <p>🎟️ STYLE10 - Get 10% Discount</p>
+            <p>🎟️ STYLE20 - Get 20% Discount</p>
+            <p>🎟️ WELCOME50 - Get ₹50 Discount</p>
+        </div>
+
+        <div class="product-card">
+            <h2>Apply Coupon</h2>
+
+            <input
+                type="text"
+                id="coupon-code"
+                placeholder="Enter Coupon Code"
+            >
+
+            <button onclick="applyCoupon()">
+                Apply Coupon
+            </button>
+
+            <h3 id="coupon-message"></h3>
+
+            <h2 id="discount-total">Total: ₹0</h2>
+        </div>
+
+    </section>
+
+    <script src="offers.js"></script>
+
+</body>
+</html>

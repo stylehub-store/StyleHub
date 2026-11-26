@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - StyleHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2 class="logo">STYLEHUB.</h2>
+        <a href="cart.html">Back to Cart</a>
+    </header>
+
+    <section id="checkout">
+        <h1>Checkout</h1>
+        <h3>Delivery Details</h3>
+
+        <form id="checkout-form">
+            <input type="text" id="customer-name"
+                placeholder="Enter Your Name" required>
+
+            <input type="tel" id="mobile"
+                placeholder="Mobile Number" pattern="[0-9]{10}" required>
+
+            <textarea id="address"
+                placeholder="Enter Delivery Address" required></textarea>
+
+            <h3>Payment Method</h3>
+
+            <label>
+                <input type="radio" name="payment"
+                    value="Cash on Delivery" checked>
+                Cash on Delivery
+            </label>
+
+            <h3 id="checkout-total">Total: ₹0</h3>
+
+            <button type="submit">Place Order</button>
+        </form>
+
+        <div id="order-message"></div>
+    </section>
+
+    <script src="checkout.js"></script>
+
+</body>
+</html>
